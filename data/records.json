@@ -1,0 +1,129 @@
+{
+  "places": [
+    {
+      "id": "south",
+      "rules": [
+        {
+          "from": "2027-02-01T00:00:00Z",
+          "requires": [
+            "base",
+            "amount",
+            "form",
+            "cycle"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "north",
+      "rules": [
+        {
+          "from": "2027-02-01T00:00:00Z",
+          "requires": [
+            "base",
+            "amount",
+            "form",
+            "cycle",
+            "commissionBasis"
+          ]
+        }
+      ]
+    }
+  ],
+  "mandates": [
+    {
+      "id": "mandate-a",
+      "agent": "ava",
+      "employer": "orchard-lab",
+      "job": "support",
+      "places": [
+        "south",
+        "north"
+      ],
+      "permissions": [
+        "publish",
+        "invite"
+      ]
+    },
+    {
+      "id": "mandate-b",
+      "agent": "birch",
+      "employer": "orchard-lab",
+      "job": "support",
+      "places": [
+        "south"
+      ],
+      "permissions": [
+        "invite"
+      ]
+    }
+  ],
+  "disclosures": [
+    {
+      "id": "sd-1",
+      "job": "support",
+      "place": "south",
+      "base": "固定报酬",
+      "amount": 550000,
+      "form": "银行转账",
+      "cycle": "月",
+      "shift": "日班",
+      "phoneLabel": "咨询1"
+    },
+    {
+      "id": "sd-2",
+      "job": "support",
+      "place": "south",
+      "base": "固定报酬",
+      "amount": 620000,
+      "form": "银行转账",
+      "cycle": "月",
+      "shift": "轮班",
+      "phoneLabel": "咨询2"
+    },
+    {
+      "id": "nd-1",
+      "job": "support",
+      "place": "north",
+      "base": "固定报酬",
+      "amount": 610000,
+      "form": "银行转账",
+      "cycle": "月",
+      "shift": "日班",
+      "phoneLabel": "咨询1"
+    }
+  ],
+  "applicants": [
+    {
+      "id": "river",
+      "contact": "river@example.invalid",
+      "job": "support",
+      "seen": "sd-1",
+      "allowed": [
+        "ava"
+      ]
+    },
+    {
+      "id": "tree",
+      "contact": "tree@example.invalid",
+      "job": "support",
+      "seen": "sd-1",
+      "allowed": [
+        "ava",
+        "birch"
+      ]
+    }
+  ],
+  "sessions": [
+    {
+      "id": "room-4",
+      "places": [
+        "south",
+        "north"
+      ],
+      "at": "2027-02-04T09:00:00Z",
+      "seats": 1,
+      "holdMinutes": 10
+    }
+  ]
+}
