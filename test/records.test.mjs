@@ -30,6 +30,26 @@ test("不同代理授权与同一面试场次的容量资料", () => {
     "sessions",
     "places",
     "places"
+  ],
+  [
+    "invitations",
+    "applicant",
+    "applicants"
+  ],
+  [
+    "invitations",
+    "seen",
+    "disclosures"
+  ],
+  [
+    "invitations",
+    "session",
+    "sessions"
+  ],
+  [
+    "employerNotices",
+    "disclosure",
+    "disclosures"
   ]
 ]) {
     const ids = new Set(data[related].map((row) => row.id));

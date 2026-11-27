@@ -91,6 +91,18 @@
       "cycle": "月",
       "shift": "日班",
       "phoneLabel": "咨询1"
+    },
+    {
+      "id": "nd-2",
+      "job": "support",
+      "place": "north",
+      "base": "固定及绩效",
+      "amount": 620000,
+      "form": "银行转账",
+      "cycle": "月",
+      "commissionBasis": "验收件数",
+      "shift": "轮班",
+      "phoneLabel": "咨询3"
     }
   ],
   "applicants": [
@@ -112,6 +124,15 @@
         "ava",
         "birch"
       ]
+    },
+    {
+      "id": "fog",
+      "contact": "fog@example.invalid",
+      "job": "support",
+      "seen": "nd-2",
+      "allowed": [
+        "ava"
+      ]
     }
   ],
   "sessions": [
@@ -124,6 +145,25 @@
       "at": "2027-02-04T09:00:00Z",
       "seats": 1,
       "holdMinutes": 10
+    }
+  ],
+  "invitations": [
+    {
+      "id": "invite-2",
+      "applicant": "tree",
+      "seen": "sd-1",
+      "session": "room-4",
+      "by": "birch",
+      "issued": "2027-02-04T08:45:00Z"
+    }
+  ],
+  "employerNotices": [
+    {
+      "id": "notice-no-keep",
+      "job": "support",
+      "disclosure": "sd-1",
+      "keepsTerms": false,
+      "at": "2027-02-04T08:46:00Z"
     }
   ]
 }
